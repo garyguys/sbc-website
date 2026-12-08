@@ -314,15 +314,39 @@ export const members = [
         location: 'South Surrey',
     },
     {
-        // Added December 2026; first attended November 2026. Community confirmed
-        // by Garrett. Profile answers pending.
+        // First attended November 2026. Form response and headshot 2026-12-08.
         slug: 'alisa-kozyreva',
         name: 'Alisa Kozyreva',
         title: 'Sales Advisor',
         company: 'Aspira Peninsula Retirement Living',
         email: 'alisa.kozyreva@siennaliving.ca',
+        phone: '236-333-5149',
+        website: 'https://aspiralife.ca/communities/aspira-peninsula-retirement-living/',
         category: 'Senior Living & Care',
         location: 'South Surrey',
+        address: '2088 152nd Street, Surrey, BC V4A 9Z4',
+        tagline: 'Helping seniors and families find the right fit in retirement living.',
+        blurb:
+            'Alisa is a Sales Advisor at Aspira Peninsula Retirement Living. Her background spans hotels, moving services, property management and operations management at an independent living community, so she brings a practical understanding of what it takes to make a new place feel like home. In her current role, she helps seniors and their families explore their options and plan their next chapter with confidence.\n\nAlisa enjoys working with seniors because she values their stories and the trust built through personal connections. Her approach is warm, honest and focused on helping each person feel heard, supported and at ease throughout the move.',
+        services: [
+            'Retirement living consultations',
+            'Community and suite tours',
+            'Guidance on suite options and pricing',
+            'Support with applications and lease paperwork',
+            'Wellness assessments for optional care services',
+            'Move-in planning with residents, families and the community team',
+        ],
+        idealClients:
+            'Seniors looking for independent living with optional support, and adult children helping a parent move closer to family. Often they are finding home upkeep, cooking or living alone harder, and want a welcoming community, practical guidance and a clear plan for their next move.',
+        gettingStarted:
+            'Call or email Alisa to discuss your needs, preferred timing and budget. From there, book a personal tour of Peninsula Retirement Living, explore the available suites and enjoy a complimentary lunch to get a feel for the community.',
+        freeConsultation: true,
+        payment: ['Private pay', 'Government programs or grants'],
+        hours: 'Monday to Friday, 9:00 a.m. to 5:00 p.m.',
+        languages: ['English', 'Russian', 'Ukrainian'],
+        years: '6 to 10 years',
+        areasServed: ['Surrey and White Rock'],
+        photo: '/members/alisa-kozyreva.jpg',
     },
     {
         // Added December 2026. Joined September 2026 for Suncrest. Title and
