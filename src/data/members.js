@@ -814,8 +814,7 @@ export const members = [
         freeConsultation: true,
         payment: ['Private pay', 'Extended health or insurance', 'Government programs or grants', 'Payment plans available', 'Visa and Mastercard'],
         accreditations: ['Licensed and regulated by Consumer Protection BC (licence 16036)'],
-        // 24-hour line from his email signature ("Report Death 24hrs").
-        hours: '24 hours a day, 365 days a year. To report a death at any hour, call 604-857-5779.',
+        hours: '24 hours a day, 365 days a year',
         languages: ['English', 'Tagalog', 'Spanish'],
         years: 'Under 2 years',
         established: 1992,
