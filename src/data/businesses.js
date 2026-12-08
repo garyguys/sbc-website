@@ -165,7 +165,6 @@ export const businesses = {
     'adult-cognitive-wellness-centre': {
         company: 'Adult Cognitive Wellness Centre',
         website: 'https://adultcognitivewellnesscentre.ca',
-        category: 'Health & Wellness',
         location: 'Langley',
         // Unit number from the form; postal code from the centre's website
         // (the form said V3B 6B4, which is a Port Coquitlam code).

@@ -474,6 +474,7 @@ export const members = [
         company: 'Adult Cognitive Wellness Centre',
         email: 'info@adultcognitivewellnesscentre.ca',
         phone: '778-549-6413',
+        category: 'Health & Wellness',
         blurb:
             'I joined the Adult Cognitive Wellness Centre in 2020 and have had the privilege of growing with the program from its early days. I began by supporting clients during activities and providing one-to-one assistance when needed. Over time, I became more involved in client intake, family communication and program coordination.\n\nWhat I enjoy most about working with older adults is building genuine relationships and seeing how meaningful engagement can positively change someone’s mood and day, because dementia care should feel like connection, not isolation. Even on busy days, I still enjoy spending time with clients, joining activities and sharing conversations. The Adult Cognitive Wellness Centre brings innovation to dementia care.',
         languages: ['English', 'Punjabi', 'Hindi', 'Farsi'],
