@@ -782,18 +782,52 @@ export const members = [
 
     // ========================= End-of-Life Services =========================
     {
-        // Took over from Vanessa King, October 2026. Profile answers pending.
+        // Took over from Vanessa King, October 2026.
+        // Form response 2026-12-08; headshot and logo emailed the same day.
         slug: 'hipolito-reyes',
         name: 'Hipolito Reyes',
+        title: 'Manager, Community Outreach & Advance Planning',
         company: 'Alternatives Funeral & Cremation Services',
         email: 'h.reyes@myalternatives.ca',
-        phone: '604-857-5779', // published on myalternatives.ca
+        phone: '778-999-3181',
         website: 'https://www.myalternatives.ca',
         category: 'End-of-Life Services',
         location: 'Aldergrove',
         address: '3070 275A Street, Aldergrove, BC V4W 3L4',
-        description: 'Accessible, flexible cremation and funeral services, available around the clock, from simple cremation to celebrations of life and full funeral services, serving Metro Vancouver and the Fraser Valley.',
-        services: ['Simple cremation', 'Funeral services', 'Celebrations of life', 'Graveside and green burial', 'Witness cremation', 'Sea scatter', 'Pre-planning and prepaid arrangements'],
+        blurb:
+            'Hipolito Reyes is the Community Outreach Manager at Alternatives Funeral & Cremation Services, dedicated to supporting seniors and families with compassion, dignity and respect. Through community engagement, educational seminars and personalized guidance, he helps individuals understand the importance of funeral pre-planning and make informed decisions.\n\nHis passion for working with seniors stems from his appreciation for their life experiences and his commitment to ensuring they feel valued, supported and empowered. Fluent in English and Spanish, Hipolito builds meaningful relationships within diverse communities.',
+        description:
+            'Alternatives Funeral & Cremation Services provides compassionate, personalized and affordable funeral, cremation and advance funeral planning services to individuals, seniors and families from all cultural and religious backgrounds. The company is committed to helping families navigate life’s most difficult transitions with dignity, respect and peace of mind.\n\nWhat sets Alternatives apart is its personalized approach, transparent pricing, flexible service options and commitment to culturally sensitive care. Through community outreach, educational seminars and multilingual support, Alternatives empowers seniors and their families to make informed decisions, honour their traditions and plan confidently for the future, while reducing the emotional and financial burden on their loved ones.',
+        services: [
+            'Cremation services',
+            'Burial services',
+            'Advance funeral planning',
+            'Memorial services',
+            'Celebrations of life',
+            'Traditional funeral ceremonies',
+            'International repatriation of human remains and ashes',
+        ],
+        idealClients:
+            'Seniors, retirees, individuals and families seeking compassionate, affordable and personalized funeral and cremation services, including those interested in advance funeral planning, reducing the emotional and financial burden on loved ones, and receiving culturally sensitive guidance with dignity, respect and peace of mind.',
+        gettingStarted:
+            'Contact us by phone or email to schedule a complimentary, no-obligation consultation. In that meeting you can discuss your needs, explore the service options, receive personalized guidance and make informed decisions in a comfortable environment.',
+        freeConsultation: true,
+        payment: ['Private pay', 'Extended health or insurance', 'Government programs or grants', 'Payment plans available', 'Visa and Mastercard'],
+        accreditations: ['Licensed and regulated by Consumer Protection BC (licence 16036)'],
+        // 24-hour line from his email signature ("Report Death 24hrs").
+        hours: '24 hours a day, 365 days a year. To report a death at any hour, call 604-857-5779.',
+        languages: ['English', 'Tagalog', 'Spanish'],
+        years: 'Under 2 years',
+        established: 1992,
+        areasServed: [...LOWER_MAINLAND, ...FRASER_VALLEY, 'Sea to Sky', 'Sunshine Coast', 'Vancouver Island'],
+        social: {
+            // The form gave names, not links, for LinkedIn and Facebook. The
+            // Facebook page is the company one from his email signature.
+            facebook: 'https://www.facebook.com/myalternatives',
+            instagram: 'hipolitoreyes_alternatives',
+        },
+        photo: '/members/hipolito-reyes.jpg',
+        logo: '/members/logos/alternatives.png',
     },
 
     // ======================= Community Organizations ========================
