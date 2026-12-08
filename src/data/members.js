@@ -303,8 +303,8 @@ export const members = [
         services: ['Independent living', 'Assisted living', 'Memory living', 'Long-term care'],
     },
     {
-        // Added December 2026 from the member list; community taken from her
-        // Chartwell email display name. Profile answers pending.
+        // Added December 2026 from the member list; community confirmed by
+        // Garrett. Profile answers pending.
         slug: 'bridget-mclachlan',
         name: 'Bridget McLachlan',
         company: 'Chartwell Crescent Gardens',
@@ -314,8 +314,8 @@ export const members = [
         location: 'South Surrey',
     },
     {
-        // Added December 2026; first attended November 2026. The minutes name
-        // both Aspira Pacifica and Aspira Peninsula. TODO: confirm community.
+        // Added December 2026; first attended November 2026. Community confirmed
+        // by Garrett. Profile answers pending.
         slug: 'alisa-kozyreva',
         name: 'Alisa Kozyreva',
         title: 'Sales Advisor',
