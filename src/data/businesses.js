@@ -162,6 +162,67 @@ export const businesses = {
         ],
         social: { facebook: 'https://www.facebook.com/profile.php?id=61592800696476' },
     },
+    'adult-cognitive-wellness-centre': {
+        company: 'Adult Cognitive Wellness Centre',
+        website: 'https://adultcognitivewellnesscentre.ca',
+        category: 'Health & Wellness',
+        location: 'Langley',
+        // Unit number from the form; postal code from the centre's website
+        // (the form said V3B 6B4, which is a Port Coquitlam code).
+        address: '#3 - 6676 203rd Street, Langley, BC V2Y 2Z1',
+        tagline: 'Dementia and cognitive wellness day centre.',
+        description:
+            'Adult Cognitive Wellness Centre is dedicated to supporting brain health, cognitive wellness, meaningful engagement and quality of life for older adults, including individuals living with mild cognitive impairment or dementia.\n\nOur vision is to create a welcoming, dementia-friendly environment where every person is seen for their strengths, abilities, interests and life experiences. What makes our group dementia day program unique is our small-group approach, allowing participants to receive more individualized attention while building meaningful social connections.\n\nWe use a holistic approach that supports the whole person through cognitive stimulation, music, movement, recreation, social engagement and purposeful activities. Our Montessori-inspired programming focuses on remaining abilities, choice, independence and meaningful participation. We offer a free half-day trial.',
+        services: [
+            'Dementia-friendly group day program',
+            'Adult Cognitive Wellness Program for early-stage cognitive changes',
+            'One-to-one therapeutic recreation',
+            'In-home dementia care, Montessori-inspired approach',
+            'Brain fitness group program',
+            'Family caregiver support group',
+            'Music and movement program',
+            'Circl cognitive screening and brain health tracking',
+            'Free half-day trial',
+        ],
+        idealClients:
+            'Older adults who want to support brain health, stay socially connected and remain engaged, including people with early cognitive changes, mild cognitive impairment or dementia. We also support families seeking meaningful programs, respite and caregiver support, and senior communities who want to partner with us to bring the program to their residents.',
+        gettingStarted:
+            'Call us or book online. We offer a free consultation, virtually or in person, to learn about your needs, answer questions and help determine the best program or service for you. No referral is needed, and there is no waiting list.',
+        freeConsultation: true,
+        payment: ['Private pay', 'Veterans Affairs Canada', 'Extended health or insurance', 'Government programs or grants'],
+        accreditations: ['BBB Accredited', 'Chamber of Commerce member'],
+        hours: 'Monday to Friday, 9:00 a.m. to 4:00 p.m.',
+        established: 2020,
+        areasServed: [
+            'Vancouver',
+            'North Shore (North and West Vancouver)',
+            'Burnaby and New Westminster',
+            'Tri-Cities (Coquitlam, Port Coquitlam, Port Moody)',
+            'Richmond',
+            'Surrey and White Rock',
+            'Delta, Ladner and Tsawwassen',
+            'Langley',
+            'Maple Ridge and Pitt Meadows',
+            'Abbotsford and Mission',
+            'Vancouver Island',
+        ],
+        social: {
+            linkedin: 'https://www.linkedin.com/in/adult-cognitive-wellness-centre-04b14723b/',
+            facebook: 'https://www.facebook.com/Adult-Cognitive-Wellness-Centre-101305794905864/',
+            // The form's Instagram answer repeated the LinkedIn link; this is
+            // the Instagram account listed on the centre's own website.
+            instagram: 'adultcognitivewellnesscentre',
+        },
+        logo: '/members/logos/adult-cognitive-wellness-centre.png',
+    },
+    'physiatrix-rehab': {
+        company: 'Physiatrix Rehab',
+        website: 'https://www.physiatrixrehab.com',
+        location: 'Delta, Surrey and Langley',
+        address: '105 - 11957 80 Avenue, Delta, BC V4C 0E1',
+        description: 'Registered physiotherapists who come to you: rehabilitation at home across Delta, Surrey and Langley, with clinic-based physiotherapy, massage therapy and acupuncture also available.',
+        services: ['In-home physiotherapy', 'Clinic physiotherapy', 'Massage therapy', 'Acupuncture'],
+    },
 };
 
 /**
