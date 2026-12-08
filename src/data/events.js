@@ -64,18 +64,6 @@ export const events = [
         audience: 'public',
         organizer: 'spn',
     },
-    {
-        // Second Thursday of the month, per the standing schedule. Host venue
-        // not confirmed as of 2026-12-08; update `location` once it is.
-        date: '2027-01-14',
-        time: '9:00 to 11:00 a.m.',
-        title: 'SPN monthly members meeting',
-        summary:
-            'Members meet on the second Thursday of every month, in person and by Zoom. Professionals who work with seniors and would like to attend as a guest can ask us through the contact form.',
-        location: 'Location to confirm',
-        audience: 'members',
-        organizer: 'spn',
-    },
 ];
 
 const MONTHS = [

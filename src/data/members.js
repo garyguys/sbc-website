@@ -5,8 +5,8 @@
 // Directory" form responses and the SPN main roster spreadsheet.
 // Roster changes December 2026, from the Sept-Nov meeting minutes and the
 // member mailing list: Keri Severinski (Bria) and Vanessa King (Alternatives)
-// removed; Hipolito Reyes, Rani Sidhu, Bridget McLachlan and Michelle Bennett
-// added with contact details only, pending their profile answers.
+// removed; Hipolito Reyes, Rani Sidhu, Kelsey Geertsma, Alisa Kozyreva,
+// Bridget McLachlan and Michelle Bennett added with contact details only, pending their profile answers.
 //
 // EVERYTHING IN THIS FILE IS PUBLIC. Only put here what a member has agreed
 // to publish. Internal notes, personal mobiles and home addresses stay out.
@@ -314,13 +314,24 @@ export const members = [
         location: 'South Surrey',
     },
     {
+        // Added December 2026; first attended November 2026. The minutes name
+        // both Aspira Pacifica and Aspira Peninsula. TODO: confirm community.
+        slug: 'alisa-kozyreva',
+        name: 'Alisa Kozyreva',
+        title: 'Sales Advisor',
+        company: 'Aspira Peninsula Retirement Living',
+        email: 'alisa.kozyreva@siennaliving.ca',
+        category: 'Senior Living & Care',
+        location: 'South Surrey',
+    },
+    {
         // Added December 2026. Joined September 2026 for Suncrest. Title and
-        // phone from her email signature. TODO: confirm the email to publish.
+        // phone from her email signature; email is Suncrest's general address.
         slug: 'michelle-bennett',
         name: 'Michelle Bennett',
         title: 'Community Relations & Sales Advisor',
         company: 'Suncrest Retirement Community',
-        email: 'soldbymichelleb@gmail.com',
+        email: 'suncrestbc@telus.net',
         phone: '604-240-8160',
         category: 'Senior Living & Care',
         location: 'Surrey',
@@ -661,6 +672,20 @@ export const members = [
         category: 'Financial Services',
         description: 'A mortgage brokerage working with more than 26 lenders to find the right fit, with a focus on reverse mortgages that let seniors access the equity in their home. Also handles refinancing, renewals, debt consolidation and home equity lines of credit.',
         services: ['Reverse mortgages (CHIP)', 'Home equity lines of credit', 'Mortgage refinancing and renewals', 'Debt consolidation', 'Mortgage pre-approval'],
+    },
+    {
+        // Added December 2026; attended October and November 2026. Details
+        // from her email signature. Profile answers pending.
+        slug: 'kelsey-geertsma',
+        name: 'Kelsey Geertsma',
+        credentials: 'PFP',
+        title: 'Financial Planner',
+        company: 'RBC Royal Bank',
+        email: 'kelsey.geertsma@rbc.com',
+        phone: '604-830-6197',
+        category: 'Financial Services',
+        location: 'Surrey',
+        address: 'Sullivan Square Branch, 15365 Highway 10, Surrey, BC',
     },
     {
         // Added December 2026. Works with Moreen. Phone from her email
