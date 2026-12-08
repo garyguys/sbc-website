@@ -27,6 +27,7 @@ const TOPICS = [
     'Wills, powers of attorney and finances',
     'Staying active, connected and safe',
     'An upcoming event',
+    'Joining the network as a professional',
     'Something else',
 ];
 

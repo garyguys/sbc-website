@@ -3,6 +3,10 @@
 // -----------------------------------------------------------------------------
 // Last reconciled: September 2026, against the "SPN Member Profile - Public
 // Directory" form responses and the SPN main roster spreadsheet.
+// Roster changes December 2026, from the Sept-Nov meeting minutes and the
+// member mailing list: Keri Severinski (Bria) and Vanessa King (Alternatives)
+// removed; Hipolito Reyes, Rani Sidhu, Bridget McLachlan and Michelle Bennett
+// added with contact details only, pending their profile answers.
 //
 // EVERYTHING IN THIS FILE IS PUBLIC. Only put here what a member has agreed
 // to publish. Internal notes, personal mobiles and home addresses stay out.
@@ -198,6 +202,7 @@ export const members = [
     {
         slug: 'michael-amirani',
         name: 'Michael Amirani',
+        title: 'Community Relations Manager',
         company: 'Langley Seniors Village',
         email: 'michaelamirani@retirementconcepts.com',
         phone: '604-307-9066',
@@ -205,7 +210,7 @@ export const members = [
         category: 'Senior Living & Care',
         location: 'Langley',
         address: '20363 65th Avenue, Langley, BC V2Y 3E3',
-        description: 'Independent living and assisted living residence in the Willoughby area of Langley.',
+        description: 'Independent living and assisted living residence in the Willoughby area of Langley. Michael also looks after Guildford Seniors Village in Surrey and Dufferin Care Centre in Coquitlam.',
         services: ['Independent living', 'Assisted living'],
     },
     {
@@ -224,7 +229,7 @@ export const members = [
         blurb:
             'Shally Prasad has worked with seniors for over three years. After leaving accounting, she began her career in retirement living as a contract office manager. She now works in independent living and is passionate about helping seniors maintain their independence and quality of life. Her personal experience supporting her father, who lives with dementia, has deepened her compassion and understanding of seniors and their families. Through her work and involvement with the Seniors Professional Network, Shally continues to build meaningful connections and find ways to improve the lives of older adults.',
         description:
-            'Bolivar Creek Retirement Residence is a welcoming, newer independent living community in North Surrey, designed for seniors who value their independence while enjoying the comfort, connection and convenience of community living. Residents enjoy thoughtfully designed suites, daily dining, bi-weekly housekeeping, social and recreational activities, fitness opportunities and 24/7 on-site support.\n\nWhat makes Bolivar Creek unique is its ability to support seniors as their needs change. Residents have access to private home support services that can provide additional assistance and help them age in place. The community also features a new on-site pharmacy, with a medical clinic planned to open in November 2026.',
+            'Bolivar Creek Retirement Residence is a welcoming, newer independent living community in North Surrey, designed for seniors who value their independence while enjoying the comfort, connection and convenience of community living. Residents enjoy thoughtfully designed suites, daily dining, bi-weekly housekeeping, social and recreational activities, fitness opportunities and 24/7 on-site support.\n\nWhat makes Bolivar Creek unique is its ability to support seniors as their needs change. Residents have access to private home support services that can provide additional assistance and help them age in place. The community also features a new on-site pharmacy, with an on-site medical clinic planned.',
         services: [
             'Independent living for seniors 55+',
             'Daily meals',
@@ -285,21 +290,6 @@ export const members = [
         ],
     },
     {
-        slug: 'keri-severinski',
-        name: 'Keri Severinski',
-        company: 'Bria Communities',
-        email: 'keri.severinski@briacommunities.ca',
-        phone: '604-510-5091', // published on briacommunities.ca (Sunridge Gardens)
-        website: 'https://briacommunities.ca/communities/',
-        category: 'Senior Living & Care',
-        location: 'Langley',
-        description: 'Bria Communities is a collection of local retirement communities and long-term care homes in Langley and Tsawwassen. Keri looks after the two Langley communities.',
-        locations: [
-            { name: 'Sunridge Gardens', address: '22301 Fraser Highway, Langley, BC V3A 4H5', phone: '604-510-5091', website: 'https://briacommunities.ca/communities/sunridge-gardens/' },
-            { name: 'Magnolia Gardens', address: '5840 Glover Road, Langley, BC V3A 9K3', phone: '604-514-1210', website: 'https://briacommunities.ca/communities/magnolia-gardens/' },
-        ],
-    },
-    {
         slug: 'cassandra-stephens',
         name: 'Cassandra Stephens',
         company: 'Chartwell Langley Gardens',
@@ -311,6 +301,29 @@ export const members = [
         address: '8888 202nd Street, Langley, BC V1M 4A7',
         description: 'A Langley retirement residence offering independent living and assisted living through to memory living and long-term care, so support can grow as needs change.',
         services: ['Independent living', 'Assisted living', 'Memory living', 'Long-term care'],
+    },
+    {
+        // Added December 2026 from the member list; community taken from her
+        // Chartwell email display name. Profile answers pending.
+        slug: 'bridget-mclachlan',
+        name: 'Bridget McLachlan',
+        company: 'Chartwell Crescent Gardens',
+        email: 'bmclachlan@chartwell.com',
+        website: 'https://chartwell.com',
+        category: 'Senior Living & Care',
+        location: 'South Surrey',
+    },
+    {
+        // Added December 2026. Joined September 2026 for Suncrest. Title and
+        // phone from her email signature. TODO: confirm the email to publish.
+        slug: 'michelle-bennett',
+        name: 'Michelle Bennett',
+        title: 'Community Relations & Sales Advisor',
+        company: 'Suncrest Retirement Community',
+        email: 'soldbymichelleb@gmail.com',
+        phone: '604-240-8160',
+        category: 'Senior Living & Care',
+        location: 'Surrey',
     },
 
     // ========================== Health & Wellness ===========================
@@ -402,9 +415,9 @@ export const members = [
         social: {
             linkedin: 'https://www.linkedin.com/company/advanced-foot-care-by-nurses-inc-bc./',
             instagram: 'advancedfootcarebynursesincbc',
-            photo: '/members/diane-hill-doell.jpg',
+        },
+        photo: '/members/diane-hill-doell.jpg',
         logo: '/members/logos/advanced-foot-care.png',
-    },
     },
     {
         slug: 'harleen-kalra',
@@ -617,6 +630,8 @@ export const members = [
         ],
         // TODO social: the form gave the Facebook page name only ("Heart to
         // Home Meals Vancouver"), not a link. Add facebook: '<url>' when known.
+        booking: 'https://www.hearttohomemeals.ca/my-menu-online',
+        bookingLabel: 'View the menu',
         logo: '/members/logos/heart-to-home-meals.png',
         // Headshot to follow.
     },
@@ -646,6 +661,17 @@ export const members = [
         category: 'Financial Services',
         description: 'A mortgage brokerage working with more than 26 lenders to find the right fit, with a focus on reverse mortgages that let seniors access the equity in their home. Also handles refinancing, renewals, debt consolidation and home equity lines of credit.',
         services: ['Reverse mortgages (CHIP)', 'Home equity lines of credit', 'Mortgage refinancing and renewals', 'Debt consolidation', 'Mortgage pre-approval'],
+    },
+    {
+        // Added December 2026. Works with Moreen. Phone from her email
+        // signature ("DLC A Better Way"). Profile answers pending.
+        slug: 'rani-sidhu',
+        name: 'Rani Sidhu',
+        title: 'Mortgage Broker',
+        company: 'Dominion Lending Centres',
+        email: 'ranisidhu5036@gmail.com',
+        phone: '604-726-5036',
+        category: 'Financial Services',
     },
 
     // ============================= Real Estate ==============================
@@ -749,10 +775,11 @@ export const members = [
 
     // ========================= End-of-Life Services =========================
     {
-        slug: 'vanessa-king',
-        name: 'Vanessa King',
+        // Took over from Vanessa King, October 2026. Profile answers pending.
+        slug: 'hipolito-reyes',
+        name: 'Hipolito Reyes',
         company: 'Alternatives Funeral & Cremation Services',
-        email: 'v.king@myalternatives.ca',
+        email: 'h.reyes@myalternatives.ca',
         phone: '604-857-5779', // published on myalternatives.ca
         website: 'https://www.myalternatives.ca',
         category: 'End-of-Life Services',

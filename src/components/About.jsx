@@ -16,7 +16,7 @@ const PILLARS = [
     {
         eyebrow: 'Support',
         title: 'We answer for the standard',
-        body: 'Membership is by invitation, and members hold each other to how older adults should be treated — not just served.',
+        body: 'Membership is by invitation, and members hold each other to how older adults should be treated — not just served. Professionals who work with seniors can ask about joining through the form below.',
         icon: ShieldCheck,
     },
 ];
